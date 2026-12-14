@@ -1,5 +1,7 @@
 # NewGlass — Optimizador de Corte de Vidrio
 
+> **Repositorio histórico archivado:** el sistema activo se desarrolla y despliega desde [newglass-frontend](https://github.com/melendezzz26/newglass-frontend) y [newglass-backend](https://github.com/melendezzz26/newglass-backend). Este monorepo ya no se despliega ni recibe cambios de producto.
+
 NewGlass es un sistema web para gestionar materiales y pedidos y optimizar la
 distribución de piezas de vidrio sobre planchas y retazos reutilizables.
 
